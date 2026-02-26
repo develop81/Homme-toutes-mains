@@ -1,0 +1,17 @@
+@use './variables.scss' as*;
+// Style du bouton (optionnel)
+.contactButton  {
+  padding: 1px 20px;
+  background: $background-contact-button;
+  color: $color-3;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+
+&:hover {
+  a {
+    color: rgb(179, 120, 48);
+  }
+            background: $button-mailto-hover; /* Couleur de fond quand on survole */
+        }}

@@ -1,0 +1,8 @@
+@use './variables.scss'as *;
+.buttonTranslation {
+.button {
+    background-color: $color-1;
+}
+.button:hover {
+    background-color: $color-2;
+}}

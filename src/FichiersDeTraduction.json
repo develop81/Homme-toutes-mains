@@ -1,0 +1,276 @@
+
+{
+  "en": {
+    "welcome": "welcome to my app!",
+    "Hello": "Hello, {{name}}!"
+  },
+  "fr": {
+    "welcome": "Bienvenue dans mon application!",
+    "Hello": "Bonjour, {{name}}!"
+  },
+  "es": {
+    "welcome": "¡bienvenido a mi aplicación!",
+    "Hello": "¡Hola, {{name}}!"
+  },
+  "oc": {
+    "welcome": "benvenguda a ma aplicacion!",
+    "Hello": "bonjorn, {{name}}!"
+  },
+  "it": {
+    "welcome": "benvenuto nella mia applicazione!",
+    "Hello": "Ciao, {{name}}!"
+  },
+  "de": {
+    "welcome": "Willkommen in meiner App!",
+    "Hello": "Hallo, {{name}}!"
+  },
+    "pt": {
+        "welcome": "bem-vindo ao meu aplicativo!",
+        "Hello": "Olá, {{name}}!"
+    },
+    "ru": {
+        "welcome": "добро пожаловать в мою программу!",
+        "Hello": "Привет, {{name}}!"
+    },  
+    "ja": {
+        "welcome": "私のアプリケーションへようこそ！",
+        "Hello": "{{name}}さん、こんにちは！"
+    },
+    "zh": {
+        "welcome": "欢迎使用我的应用程序！",
+        "Hello": "你好，{{name}}！"
+    },
+    "ko": {
+        "welcome": "내 앱에 오신 것을 환영합니다!",
+        "Hello": "{{name}}님 안녕하세요!"
+    },
+    "nl": {
+        "welcome": "Welkom bij mijn app!",
+        "Hello": "Hallo, {{name}}!"
+    },
+    "pl": {
+        "welcome": "Witamy w mojej aplikacji!",
+        "Hello": "Cześć, {{name}}!"
+    },
+    "sv": {
+        "welcome": "Välkommen till min app!",
+        "Hello": "Hej, {{name}}!"
+    },
+    "tr": {
+        "welcome": "Uygulamama hoş geldiniz!",
+        "Hello": "Merhaba, {{name}}!"
+    },
+    "ar": {
+        "welcome": "مرحبا بكم في تطبيقي!",
+        "Hello": "مرحبًا، {{name}}!"
+    },
+    "he": {
+        "welcome": "ברוכים הבאים לפלטפורמת שלי!",
+        "Hello": "שלום, {{name}}!"
+    },
+    "fa": {
+        "welcome": "به برنامگم خوش آمدید!",
+        "Hello": "سلام، {{name}}!"
+    },
+    "cs": {
+        "welcome": "Vítejte v mé aplikaci!",
+        "Hello": "Ahoj, {{name}}!"
+    },
+    "hu": {
+        "welcome": "Üdvözlünk az alkalmazásomban!",
+        "Hello": "Szia, {{name}}!"
+    },
+    "da": {
+        "welcome": "Velkommen til min app!",
+        "Hello": "Hej, {{name}}!"
+    }
+,    "fi": {
+        "welcome": "Tervetuloa sovellukseeni!",
+        "Hello": "Hei, {{name}}!"
+    }
+,    "no": {
+        "welcome": "Velkommen til appen min!",
+        "Hello": "Hei, {{name}}!"
+    },
+    "ro": {
+        "welcome": "Bine ai venit în aplicația mea!",
+        "Hello": "Salutări, {{name}}!"
+    },
+    "el": {
+        "welcome": "Καλώς ήρθατε στην εφαρμογή μου!",
+        "Hello": "Γειά σου, {{name}}!"
+    },
+    "sk": {
+        "welcome": "Vitajte v mojom aplikácii!",
+        "Hello": "Ahoj, {{name}}!"
+    },
+    "sr": {
+        "welcome": "Добродошли у моју апликацију!",
+        "Hello": "Здраво, {{name}}!"
+    },
+    "th": {
+        "welcome": "ยินดีต้อนรับเข้าสู่แอปของฉัน!",
+        "Hello": "สวัสดีค่ะ, {{name}}!"
+    },
+    "id": {
+        "welcome": "Selamat datang di aplikasi saya!",
+        "Hello": "Halo, {{name}}!"
+    },
+    "ms": {
+        "welcome": "Selamat datang ke aplikasi saya!",
+        "Hello": "Hai, {{name}}!"
+    },
+    "vi": {
+        "welcome": "Chào mừng bạn đến với ứng dụng của tôi!",
+        "Hello": "Xin chào, {{name}}!"
+    },
+    "hr": {
+        "welcome": "Dobrodošli u moju aplikaciju!",
+        "Hello": "Pozdrav, {{name}}!"
+    },
+    "lt": {
+        "welcome": "Laukiamas jūsų į manęs programą!",
+        "Hello": "Labas, {{name}}!"
+    },
+    "lv": {
+        "welcome": "Laipni lūdzam manā lietotnē!",
+        "Hello": "Sveiki, {{name}}!"
+    },
+    "sl": { 
+        "welcome": "Dobrodošli v moji aplikaciji!",
+        "Hello": "Pozdravljeni, {{name}}!"
+    },
+    "et": {
+        "welcome": "Tere tulemast minu rakendusele!",
+        "Hello": "Tere, {{name}}!"
+    },
+    "uk": {
+        "welcome": "Ласкаво просимо до моєї програми!",
+        "Hello": "Привіт, {{name}}!"
+    },
+    "nb": {
+        "welcome": "Velkommen til min applikasjon!",
+        "Hello": "Hei, {{name}}!"
+    },
+   
+    "sq": {         
+        "welcome": "Mirësevini në aplikimin më vonë!",
+        "Hello": "Miresevini, {{name}}!"
+    },
+    "af": {
+        "welcome": "Welkom by my app!",
+        "Hello": "Hallo, {{name}}!"
+    },
+    "br": {
+        "welcome": "Benn viñ ar meziant-mañ!",
+        "Hello": "Kerzu, {{name}}!"
+    },
+    "bs": {
+        "welcome": "Dobrodošli na moju aplikaciju!",
+        "Hello": "Zdravo, {{name}}!"
+    },
+    "mk": {
+        "welcome": "Добредојдовте во мојата програма!",
+        "Hello": "Здраво, {{name}}!"
+    },
+    "kk": {
+        "welcome": "Менің бағдарламамға келгісіз!",
+        "Hello": "Сәлеметсіздер, {{name}}!"
+    },
+    "ky": {
+        "welcome": "Менин программамына келишиз!",
+        "Hello": "Саламатсыздар, {{name}}!"
+    },
+    "mn": {
+        "welcome": "Бидэнтэй программын хувьд тавтай морил!",
+        "Hello": "Сайн уу, {{name}}!"
+    },
+    "mt": {
+        "welcome": "Merħba fil-programm tiegħi!",
+        "Hello": "Hello, {{name}}!"
+    },
+    "cy": {
+        "welcome": "Croeso i fy nghyfieithiad yma!",
+        "Hello": "Diolch yn fawr, {{name}}!"
+    },
+            "bg": { 
+        "welcome": "Добре дошли в моята програма!",
+        "Hello": "Здравейте, {{name}}!"
+    },
+    "ca": {
+        "welcome": "Benvinguts al meu programa!",
+        "Hello": "Hola, {{name}}!"
+    },
+    "eo": {
+        "welcome": "Bonvenon en mia aplikaĵo!",
+        "Hello": "Saluton, {{name}}!"
+    },
+    "ga": {
+        "welcome": "Dia dhuit leis an t-ábhar seo!",
+        "Hello": "Dia dhuit, {{name}}!"
+    },
+    "gl": {
+        "welcome": "Benvido á miña aplicación!",
+        "Hello": "Ola, {{name}}!"
+    },
+    "is": {
+        "welcome": "Velkomin í forritið mitt!",
+        "Hello": "Halló, {{name}}!"
+    },
+    "lb": {
+        "welcome": "Willkommen op der App!",
+        "Hello": "Hallo, {{name}}!"
+    },
+    "nn": {
+        "welcome": "Velkommen til appen min!",
+        "Hello": "Hei, {{name}}!"
+    },
+    "pa": {
+        "welcome": "ਵੀਚ ਕਰਨ ਲਈ ਅਸੀਂ ਤੁਹਾਡੇ ਸਮਰਪਣ ਦੇ ਜ਼ਬਜ਼",
+        "Hello": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, {{name}}!"
+    },
+    "tl": {
+        "welcome": "Magandang pagdating sa aking aplikasyon!",
+        "Hello": "Kumusta, {{name}}!"
+    },
+    "ur": {
+        "welcome": "آپ کو میری ابجکٹ پر خوش آمدید!",
+        "Hello": "ہیلو، {{name}}!"
+    },
+    "yi": {
+        "welcome": "אַזויי בְּהוֹד אֶל מירעאַךע דער פראגמאט!",
+        "Hello": "היי, {{name}}!"
+    },  
+    "hy": {
+        "welcome": "Բարի գալուստ ձեզ մեր ծրագիրին!",
+        "Hello": "Բարև, {{name}}!"
+    },
+    "ka": {
+        "welcome": "მოგესალმებით ჩვენი პროგრამაში!",
+        "Hello": "გამარჯობა, {{name}}!"
+    },
+    "az": {
+        "welcome": "Proqramıma xoş gəlmisiniz!",
+        "Hello": "Salam, {{name}}!"
+    },
+    "be": {
+        "welcome": "Добро пажаловатай на нашу программу!",
+        "Hello": "Прывітанне, {{name}}!"
+    },
+    "bn": {
+        "welcome": "আমার প্রোগ্রামে আপনাকে স্বাগতম!",
+        "Hello": "হ্যালো, {{name}}!"
+    },
+    "gu": {
+        "welcome": "મારી પ્રોગ્રામમાં આપનું સ્વાગત છે!",
+        "Hello": "હેલો, {{name}}!"
+    },  
+    "km": {
+        "welcome": "សូមស្វាគមន៍មកកាន់កម្មវិធីរបស់ខ្ញុំ!",
+        "Hello": "សួស្តី, {{name}}!"
+    },
+    "uz": {
+        "welcome": "Menning dasturlashiga xush kelibsiz!",
+        "Hello": "Salom, {{name}}!"
+    }
+}   

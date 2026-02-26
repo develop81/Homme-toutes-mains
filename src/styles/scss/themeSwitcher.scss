@@ -1,0 +1,329 @@
+@use './variables.scss'as *;
+
+// .buttonSwitcher {
+//   border-radius: 50%;
+//   background: red;
+.darkModeToggle_containeur {
+  border-radius: 20%;
+  background: green;
+  pointer-events: auto;
+  top: 20px;
+  right: 60px;
+  position: fixed;
+  width: 4em;
+  height: 4em;
+  // cursor:pointer;
+  transition-duration: 0.3s;
+
+  :hover {
+    background: #f2ff00;
+  }
+
+  .darkModeToggle {
+
+    // border-radius: 50%;
+
+    //  margin-left: 150px;
+    //  margin-top: 50px;
+    //  cursor: pointer;
+    // .button {
+    // display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-left: 1px;
+    margin-top: 1px;
+    border: none;
+    background-color: rgb(169, 88, 127);
+    color: rgb(255, 127, 157);
+
+    cursor: auto;
+    width: 3em;
+    height: 3em;
+    border-radius: 50%;
+    white-space: nowrap;
+    // &:disabled {
+    // pointer-events: auto;
+    // border-color: aqua;
+    cursor: pointer;
+
+    // }
+
+    background: rgb(67, 40, 186);
+    // cursor: pointer;
+    color: rgb(199, 117, 50);
+
+    &:hover {
+      background-color: rgb(176, 49, 131);
+      color: rgb(255, 255, 255);
+      fill: rgb(24, 216, 216);
+      // cursor: pointer;
+      // opacity: 0.5; 
+    }
+
+    .icone {
+      background-color: rgb(176, 49, 131);
+      fill: rgb(216, 206, 24);
+      color: rgb(250, 215, 222);
+      width: 30px;
+      height: 30px;
+       border-radius: 50%;
+      // cursor: pointer;
+
+
+      .icone:hover {
+        background-color: rgb(214, 112, 177);
+        color: rgb(242, 255, 0);
+        fill: antiquewhite;
+
+        transform: scale(1.8) rotate(0.8 deg);
+        transition: 1.8s ease-in-out;
+
+        // cursor: pointer;
+      }
+    }
+
+    .icon {
+      // color: rgb(36, 2, 2);
+      width: 20px;
+      height: 20px;
+      background-color: rgb(181, 19, 19);
+      color: bisque;
+      fill: rgb(255, 34, 0);
+      // cursor: pointer;
+      border-radius: 50%;
+
+      .icon:hover {
+        color: rgb(21, 228, 45);
+        background: blue;
+        fill: red;
+
+        transform: scale(1.8);
+        transition: 0.3s ease;
+
+      }
+    }
+  }
+}
+
+// }
+
+//    .icon {
+//      color: rgb(255, 204, 0);
+//      width: 2em;
+//      height: 2em;
+//    }
+//    .icon:hover {
+//      color: rgb(188, 148, 83);
+//      transform: scale(1.2);
+//      transition: 0.3s ease;
+//    }
+
+//   .icone{
+//     // color: $color-1; 
+//     color: salmon;   
+//      width: 2em;
+//     height: 2em; 
+// }
+//    .icone:hover {
+//      color: rgb(188, 148, 83);
+//      transform: scale(1.2);
+//      transition: 0.3s ease;
+//    }
+//    }
+
+
+
+//
+
+//   .icon {
+//     fill: pink; /* Change la couleur de remplissage */
+//   stroke: 
+// red; /* Ajoute un contour */
+//   stroke-width: 2px; /* Définit l'épaisseur du contour */
+//   transition: fill 0.3s; /* Ajoute une transition */
+//     &:hover {  fill: 
+// hotpink; /* Change la couleur au survol */
+//   }
+//   }
+//  .lucide-moon {
+//         width: 2em;
+//         height: 2em;
+//         color: $color-1;
+//         fill:
+// pink; /* Change la couleur de remplissage */
+//   stroke: 
+// rgb(0, 0, 0); /* Ajoute un contour */
+//   stroke-width: 2px; /* Définit l'épaisseur du contour */
+//   transition: fill 0.3s; /* Ajoute une transition */
+//     &:hover {  fill: 
+// hotpink; /* Change la couleur au survol */
+//   }
+//     }
+//      .lucide-sun {
+//         width: 2em;
+//         height: 2em;
+//         color: $color-1;
+//               fill: 
+// pink; /* Change la couleur de remplissage */
+//   stroke: 
+// black; /* Ajoute un contour */
+//   stroke-width: 2px; /* Définit l'épaisseur du contour */
+//   transition: fill 0.3s; /* Ajoute une transition */
+//     &:hover {  fill: 
+// hotpink; /* Change la couleur au survol */
+
+
+
+
+
+// .theme-switcher {
+//   background: green;
+// margin-left: 50px;
+// button {
+//   background: transparent;
+//   border: none;
+//   cursor: pointer;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   width: 2rem;
+//   height: 2rem;
+//   border-radius: 50%;
+//   transition: all 0.5s;
+//   transform: rotate(0deg);
+//   &:hover {
+//     background-color: #1e4187; // gray-100
+//     box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+//     transform: scale(1.1);
+//     color: #000; // black
+//     cursor: pointer;
+//     transition: all 0.5s;
+//     transform: rotate(180deg);
+//   }
+// }
+// svg {
+//   width: 2rem;
+//   height: 2rem;
+//   color: #f59e0b; // yellow-500
+//   transition: all 0.5s;
+//   transform: rotate(0deg);
+//   &:hover {
+//     background-color: #1e4187; // gray-100
+//     box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+//     transform: scale(1.1);
+//     color: #000; // black
+//     cursor: pointer;
+//     transition: all 0.5s;
+//     transform: rotate(180deg);
+//   }
+// }
+//   .sun {
+//     width: 2rem;
+//     height: 2rem;
+//     color: $color-1;
+//     // color: #f59e0b; // yellow-500
+//     // transition: all 0.5s;
+//     // transform: rotate(0deg);
+//   }
+// .sun::after {
+//   content: '';
+//   width: 2rem;
+//   height: 2rem;
+//   color: #f59e0b; // yellow-500
+//   transition: all 0.5s;
+//   transform: rotate(0deg);
+// }
+
+// .moon {
+//   width: 2rem;
+//   height: 2rem;
+//   color: #4b5563; // gray-600
+//   transition: all 0.5s;
+//   transform: rotate(0deg);
+// }
+
+//   .div {
+// // transform: rotate(0deg);
+// // transform: rotate(180deg);
+// transform: rotate(180deg);
+//   }
+// // display: flex;
+// // align-items: center;
+// // cursor: pointer;
+// // transition: transform 0.5s;
+
+
+// }
+//    cursor: pointer;
+//    .color{
+//     color: red;
+//    }
+//    .lucide {
+//   /* Change this! */
+//   color: #ffadff;
+//   width: 56px;
+//   height: 56px;
+//   stroke-width: 1px;
+// }
+//   .button {
+//     cursor: pointer;
+//     height: 5em;
+//     background: blue; // Changed color to blue
+// .sun {
+//       cursor: pointer;
+//       width: 2rem;
+//       height: 2rem;
+//       color: #f59e0b; // yellow-500
+//       transition: all 0.5s;
+//       transform: rotate(0deg);
+
+//     }
+
+//     text{
+//   color: red;
+// }
+//     .flex-item {
+//       cursor: pointer;
+//       transition: transform 0.5s;
+//       background: red;
+
+//       // @if $theme == 'dark' {
+//       //   transform: rotate(180deg);
+//       // } @else {
+//       //    transform: rotate(0deg);
+//       //  }
+//      }
+
+// .handleToggle {
+//  color: #f59e0b; 
+//  cursor: pointer;
+// }
+
+// }
+// .onClick {
+//   cursor: pointer;
+// }
+// .svg {
+//   .lucide-moon{
+//     color: red;
+//   }
+//   color: #f59e0b;
+//     cursor: pointer;
+// }
+//     .sun {
+//       cursor: pointer;
+//       width: 2rem;
+//       height: 2rem;
+//       color: #f59e0b; // yellow-500
+//       transition: all 0.5s;
+//       transform: rotate(0deg);
+//     }
+
+//     .moon {
+//       width: 2rem;
+//       height: 2rem;
+//       color: #4b5563; // gray-600
+//       transition: all 0.5s;
+//       transform: rotate(0deg);
+//     }

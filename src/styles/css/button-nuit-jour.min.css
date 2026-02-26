@@ -1,0 +1,1 @@
+.theme-toggle{--size: 2rem;background:none;border:none;padding:0;inline-size:var(--size);block-size:var(--size);aspect-ratio:1;border-radius:50%;cursor:pointer;outline-offset:5px}.theme-toggle>svg{inline-size:100%;block-size:100%;stroke-linecap:round}@media(hover: none){.theme-toggle{--size: 48px}}/*# sourceMappingURL=button-nuit-jour.min.css.map */

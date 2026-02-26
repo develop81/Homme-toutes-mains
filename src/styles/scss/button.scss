@@ -1,0 +1,15 @@
+@use './variables.scss' as*;
+
+.button {
+  padding: 1.5rem 3rem;
+  color: $color-white;
+  color: $background-button;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  transition: background-color 0.3s; 
+  border-radius: 20px;
+
+.button:hover {
+  color: $background-color-hover;
+}}

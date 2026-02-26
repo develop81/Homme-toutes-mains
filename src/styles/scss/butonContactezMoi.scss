@@ -1,0 +1,18 @@
+@use './variables.scss' as *;
+
+.buttonContactezMoi {
+  a {
+    color: rgb(255, 0, 85);
+  }
+  padding: 1.5rem 3rem;
+  color: $color-white;
+  background-color: $background-button;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  transition: background-color 0.3s;
+
+  &:hover {
+    background-color: $background-color-hover;
+  }
+}

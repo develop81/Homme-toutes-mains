@@ -1,0 +1,14 @@
+@use './variables.scss' as *;
+
+.buttonMailto {
+  padding: 1px 20px;
+  color: $background-contactLink;
+  color: $color-white;
+  border: none;
+  border-radius: 25em;
+  cursor: pointer;
+
+
+.mailto-button:hover {
+            background: $background-contactLink-hover; /* Couleur de fond quand on survole */
+        }}

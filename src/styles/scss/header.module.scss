@@ -1,0 +1,118 @@
+@use '../abstracts/colors' as *;
+@use './variables.scss'as *
+// .styles {
+//   display: flex;
+//   flex-direction: row;
+//   justify-content: space-around;
+//   align-items: center;
+
+//   h1 {
+//     color: $white;
+//   }
+
+//   ul {
+//     display: flex;
+//     flex-direction: row;
+//     justify-content: space-between;
+//     list-style-type: none;
+//     font-weight: bold;
+//     cursor: pointer;
+//     color: $dark;
+
+//     li {
+//       margin: 1em;
+//     }
+//   }
+
+
+//   .header {
+//     background: $background-header;
+
+//     display: flex;
+//     text-align: center;
+//     justify-content: space-between;
+//     font-weight: 500;
+//     padding: 40px 95px 0px 95px;
+//     height: 140px;
+//     width: 100%;
+//     place-items: center;
+//     text-decoration: none;
+//     padding: 2px;
+//     // background-color: black;
+//     color: $white;
+
+//     @media (max-width: 950px) {
+//       padding: 15px 20px 0px 20px;
+//       height: 150px;
+//     }
+
+//     // @media (max-width: 400px) {
+//     //   padding: 10px 22px 0px 20px;
+//     //   height: 38px;
+//     // }
+//     .img.header-logo.header-logo {
+//       // color: red;
+//       // background: green;
+//       height: 80px;
+//       width: 80px;
+//       margin-left: 10px;
+//     }
+//     //  @media (max-width: 950px) {
+//     //     height: 47px;
+//     //     margin-top: 5px;
+//     //   }
+
+//     //   @media (max-width: 400px) {
+//     //     height: 30px;
+//     //   }
+
+//     .ul-nav {
+//       display: flex;
+//       text-decoration: none;
+
+//       color: $title-color;
+
+//       gap: 2rem;
+//       margin-left: 200px;
+//       height: 100%;
+//       width: 100%;
+//       // padding-bottom: 2px;
+//       // justify-content: space-between;
+//       // padding-right: 5800px;
+//       text-align: right;
+
+//       li {
+//         list-style: none;
+//         // text-decoration: none;
+
+//         a {
+//           //    list-style: none;
+//           text-decoration: none;
+//           font-size: 24px;
+//           font-weight: 500;
+
+//           color: $title-color-1;
+
+//           white-space: nowrap;
+//         }
+
+//         & .nav-active {
+//           text-decoration: none;
+
+//           color: $title-color-2;
+//         }
+//       }
+//     }
+//   }
+// }
+
+// .light {
+//   background: $primary;
+// }
+
+// .dark {
+//   background: $secondary;
+// }
+//  In the above code, we have imported the  colors  file and used the  $white ,  $dark ,  $primary , and  $secondary  variables in the  navbar.module.scss  file.
+//  Now, let’s import the  navbar.module.scss  file in the  Navbar.js  file..header {
+

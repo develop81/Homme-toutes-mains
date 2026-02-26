@@ -1,0 +1,70 @@
+@use './variables.scss'as*;
+
+.footer {
+  background-color: $text-color-2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 208px;
+  width: 100%;
+  left: 0;
+  //  @media (max-width: 950px) {
+  //     margin-top: 62px;
+  //     // color: red;
+  //   }
+
+  .footer__logo {
+    height: 40px;
+    margin-top: 40px;
+
+    // filter: brightness(80);
+    @media (max-width: 950px) {
+      margin-top: 62px;
+      // color: red;
+    }
+  }
+
+
+  .footer__nav {
+
+    .ul__nav {
+      // margin-top: 80px;
+
+      .nav__item {
+        list-style: none;
+      }
+
+      a {
+        font-size: 1.5em;
+        color: $text-color-3;
+        filter: brightness(20);
+        cursor: pointer;
+        // text-decoration: none;
+
+        &:hover {
+          // text-decoration: underline;
+          color: $title-color-2;
+        }
+      }
+    }
+  }
+
+  .footer__text {
+    font-size: 1.5em;
+    // margin-top: 35px;
+    font-weight: 300;
+    text-align: center;
+    line-height: 192.6%;
+    /* 19.964px */
+    color: $text-color-3;
+    filter: brightness(20);
+    border-bottom: $color-6;
+
+    @media (max-width: 950px) {
+      font-size: 12px;
+      margin-top: 30px;
+      line-height: 142.6%;
+      /* 19.964px */
+    }
+  }
+}

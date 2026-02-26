@@ -1,0 +1,67 @@
+@use './variables.scss' as*;
+
+.mentionsLegales {
+
+    // font-size: 3em;
+    .mentions {
+   text-align: center;
+
+        h1 {
+            font-size: 2.5em;
+               color: $text-color-3;
+
+            // font-size: 30em;
+            margin-top: 200px;
+            // margin-bottom: 10px;
+        }
+
+        p {
+            // font-size: 20em;
+  font-size: 1.2em;
+  color: $text-color1;
+        }
+
+     
+
+        //  margin-top: 200px;
+
+        // p {
+        //     font-size: large;
+
+
+            // strong {
+            //     // font-size: 1em;
+            //     line-height: 1.5;
+            //     // margin-bottom: 100px;
+            //     // margin-left: 20px;
+            // }
+        // }
+
+        // a {
+        //     color: $color-7;
+        //     text-decoration: none;
+
+        //     &:hover {
+        //         text-decoration: underline;
+        //     }
+        // }
+
+        // .section {
+        //     margin-bottom: 20px;
+
+        //     h2 {
+        //         font-size: 1.5em;
+        //         margin-bottom: 10px;
+        //     }
+
+        //     ul {
+        //         list-style-type: disc;
+        //         padding-left: 20px;
+
+        //         li {
+        //             margin-bottom: 5px;
+        //         }
+        //     }
+        // }
+    }
+}

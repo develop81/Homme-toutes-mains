@@ -1,0 +1,51 @@
+@use './variables.scss' as *;
+
+.buttonMail {
+  // padding: 10px 20px; /* Espacement autour du texte */
+  text-align: center; /* Alignement du texte */
+  display: inline-block; /* Affichage en ligne */
+  padding: 12px 24px; /* Espacement autour du texte */
+  background-color: $background-contactLink; /* Couleur de fond */
+  border: none; /* Suppression de la bordure */
+  // border: 4mm ridge rgba(211, 220, 50, .6);
+  border-radius: 5rem; /* Bords arrondis */
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none; /* Retire la décoration de lien */
+  transition: background-color 0.3s ease;
+
+  a {
+    font-family: $font-family-4;
+    color: $text-color; /* Couleur du texte */
+    text-decoration: none; /* Retire la décoration de lien */
+    font-size: 24px;
+    //   font-family: 'Shrikhand', cursive;
+    // background: $background-contactLink
+    //   // background: transparent;
+    //   border: 0;
+    //   margin: 0;
+    //   outline: 0;
+    //   padding: 0;
+    //   // vertical-align: baseline;
+  }
+
+  &:hover {
+    a {
+      color: $color-9;
+    }
+    background: $background-contactLink-hover; /* Couleur de fond quand on survole */
+  }
+}
+// a {
+//   // color: aquamarine;
+//   font-size: 41px;
+//   font-family: 'Shrikhand', cursive;
+//   cursor: pointer;
+//   text-decoration: none;
+//   // background: transparent;
+//   border: 0;
+//   margin: 0;
+//   outline: 0;
+//   padding: 0;
+//   // vertical-align: baseline;
+// }
